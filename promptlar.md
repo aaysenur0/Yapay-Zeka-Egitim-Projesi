@@ -29,4 +29,24 @@ Makine öğrenmesi kavramını yapay zekâya yeni başlayan üniversite öğrenc
 Derin öğrenmeyi anlat.
 
 ### Geliştirilmiş Prompt
-Derin öğrenme kavramını başlangıç seviyesindeki öğrencilere uygun şekilde açıkla. Yapay sinir ağlarının temel çalışma mantığını anlat. Makine öğrenmesi ile derin öğrenme arasındaki farkları örneklerle göster. Teknik terimleri sadeleştir ve konu sonunda 
+Derin öğrenme kavramını başlangıç seviyesindeki öğrencilere uygun şekilde açıkla. Yapay sinir ağlarının temel çalışma mantığını anlat. Makine öğrenmesi ile derin öğrenme arasındaki farkları örneklerle göster. Teknik terimleri sadeleştir ve konu sonunda 3 adet çoktan seçmeli soru hazırla. Soruların cevaplarını açıklamalarıyla birlikte ver.
+
+## 4. Prompt: Yapay Zekânın Günlük Hayattaki Kullanımı
+
+### İlk Prompt
+Yapay zekâ nerelerde kullanılır?
+
+### Geliştirilmiş Prompt
+Yapay zekânın günlük hayattaki kullanım alanlarını eğitim, sağlık, ulaşım, güvenlik ve iletişim başlıkları altında açıkla. Her başlık için en az 2 örnek ver. Yapay zekânın insanlara sağladığı faydaları ve karşılaşılabilecek sınırlılıkları belirt. Konu sonunda 5 değerlendirme sorusu oluştur.
+
+## 5. Prompt: Yapay Zekâ Test Soruları
+
+### İlk Prompt
+Yapay zekâ hakkında test hazırla.
+
+### Geliştirilmiş Prompt
+Yapay zekâ, makine öğrenmesi, derin öğrenme ve günlük hayatta yapay zekâ kullanımı konularını kapsayan başlangıç seviyesinde 10 adet çoktan seçmeli test sorusu hazırla. Her soru 4 seçenekli olsun. Soruların zorluk seviyelerini kolay, orta ve zor olarak belirt. Testin sonunda cevap anahtarını ve her cevabın neden doğru olduğunu açıklayan kısa bilgiler ekle.
+
+## Genel Değerlendirme
+
+İlk promptlar kısa ve genel komutlardan oluşmaktadır. Geliştirilmiş promptlarda hedef kitle, açıklama biçimi, örnek sayısı ve çıktı formatı belirtilmiştir. Böylece yapay zekâdan daha ayrıntılı, düzenli ve eğitim amacıyla kullanılabilecek cevaplar alınması hedeflenmiştir.
