@@ -129,3 +129,38 @@ Temel bilgiler incelenmiş ve genel olarak doğru bulunmuştur. Ancak derin öğ
 ### Genel Sonuç
 
 Bu deneyde Gemini teknik açıklamalar bakımından daha kapsamlı sonuçlar üretmiştir. ChatGPT ise konunun temelini daha kolay anlaşılır biçimde aktarmıştır. Her iki araç da eğitim materyali hazırlamak için yararlı sonuçlar sağlamıştır.
+---
+
+## 10. Dördüncü Deney: Yapay Zekânın Günlük Hayattaki Kullanımı
+
+### Kullanılan Prompt
+
+Yapay zekânın günlük hayattaki kullanım alanlarını eğitim, sağlık, ulaşım, güvenlik ve iletişim başlıkları altında açıkla. Her başlık için en az 2 örnek ver. Yapay zekânın insanlara sağladığı faydaları ve karşılaşılabilecek sınırlılıkları belirt. Konu sonunda 5 değerlendirme sorusu oluştur.
+
+### ChatGPT Çıktısının Değerlendirilmesi
+
+- Beş farklı kullanım alanını açıklamıştır.
+- Her alan için iki örnek sunmuştur.
+- Yapay zekânın faydalarını ve sınırlılıklarını belirtmiştir.
+- Beş değerlendirme sorusu hazırlamıştır.
+- Sade ve anlaşılır bir dil kullanmıştır.
+
+### Google Gemini Çıktısının Değerlendirilmesi
+
+- Eğitim, sağlık, ulaşım, güvenlik ve iletişim alanlarını ayrıntılı açıklamıştır.
+- Her alan için iki örnek vermiştir.
+- Yapay zekânın avantajlarını ve sınırlılıklarını karşılaştırmıştır.
+- Beş değerlendirme sorusu hazırlamıştır.
+- Konuyu teknik ve açıklayıcı bir dille ele almıştır.
+
+### Karşılaştırma
+
+ChatGPT daha kısa ve anlaşılır açıklamalar sunarken Gemini daha ayrıntılı bilgiler vermiştir. İki araç da yapay zekânın günlük yaşam üzerindeki etkilerini başarılı şekilde ele almıştır.
+
+### Doğruluk Kontrolü
+
+Elde edilen bilgiler genel olarak doğrudur. Ancak sağlık ve güvenlik gibi önemli alanlarda yapay zekâ sonuçlarının insan denetiminden geçirilmesi gerektiği dikkate alınmıştır.
+
+### Genel Sonuç
+
+Bu deney sonucunda yapay zekânın birçok sektörde kullanıldığı görülmüştür. Sağladığı kolaylıkların yanında gizlilik, güvenilirlik ve yanlış sonuç üretme gibi sınırlılıkları da bulunmaktadır.
