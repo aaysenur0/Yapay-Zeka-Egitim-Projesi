@@ -53,3 +53,44 @@ Ancak her yapay zekâ sisteminin makine öğrenmesi kullanmadığı da dikkate a
 Bu deney sonucunda ChatGPT'nin daha sade ve kısa açıklamalar sunduğu, Gemini'nin ise daha ayrıntılı ve teknik bilgiler verdiği görülmüştür.
 
 Her iki araç da eğitim materyali hazırlama konusunda yararlı sonuçlar üretmiştir. Ancak yapay zekâ tarafından oluşturulan bilgilerin doğruluğunun kontrol edilmesi gerektiği anlaşılmıştır.
+---
+
+## 8. İkinci Deney: Makine Öğrenmesi
+
+### Kullanılan Prompt
+
+Makine öğrenmesi kavramını yapay zekâya yeni başlayan üniversite öğrencilerine anlat. Makine öğrenmesinin yapay zekâ ile ilişkisini açıkla. Denetimli, denetimsiz ve pekiştirmeli öğrenmeyi ayrı başlıklar altında açıkla. Her öğrenme türü için günlük hayattan bir örnek ver. Sonunda 3 kısa test sorusu oluştur.
+
+### ChatGPT Çıktısının Değerlendirilmesi
+
+- Makine öğrenmesini sade bir dille açıklamıştır.
+- Üç temel öğrenme türünü tanıtmıştır.
+- Her öğrenme türü için günlük hayattan örnek vermiştir.
+- Üç test sorusu hazırlamıştır.
+- Cevap anahtarını eklemiştir.
+
+### Google Gemini Çıktısının Değerlendirilmesi
+
+- Makine öğrenmesini ayrıntılı açıklamıştır.
+- Yapay zekâ, makine öğrenmesi ve derin öğrenme arasındaki ilişkiyi açıklamıştır.
+- Denetimli öğrenmede sınıflandırma ve regresyon kavramlarına değinmiştir.
+- Denetimsiz öğrenmede kümeleme ve boyut indirgemeyi açıklamıştır.
+- Pekiştirmeli öğrenmede ajan, ortam ve ödül kavramlarını açıklamıştır.
+- Üç test sorusu hazırlamıştır.
+- Cevap anahtarı sunmamıştır.
+
+### Karşılaştırma
+
+ChatGPT daha sade ve anlaşılır bir anlatım sunarken Gemini daha kapsamlı ve teknik açıklamalar yapmıştır.
+
+ChatGPT cevap anahtarı sunmasıyla, Gemini ise kavramları ayrıntılı açıklamasıyla öne çıkmıştır.
+
+### Doğruluk Kontrolü
+
+İki aracın verdiği bilgiler incelenmiştir. Makine öğrenmesi türleri ve yapay zekâ ile ilişkisi hakkındaki temel açıklamalar doğrudur.
+
+Konut fiyatı tahmini örneği denetimli öğrenmenin regresyon türüne uygundur.
+
+### Genel Sonuç
+
+Bu deneyde Gemini'nin teknik açıklamalar bakımından daha ayrıntılı olduğu, ChatGPT'nin ise başlangıç seviyesinde daha kolay anlaşılır sonuçlar ürettiği görülmüştür.
