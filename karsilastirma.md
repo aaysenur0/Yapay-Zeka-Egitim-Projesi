@@ -94,3 +94,38 @@ Konut fiyatı tahmini örneği denetimli öğrenmenin regresyon türüne uygundu
 ### Genel Sonuç
 
 Bu deneyde Gemini'nin teknik açıklamalar bakımından daha ayrıntılı olduğu, ChatGPT'nin ise başlangıç seviyesinde daha kolay anlaşılır sonuçlar ürettiği görülmüştür.
+---
+
+## 9. Üçüncü Deney: Derin Öğrenme
+
+### Kullanılan Prompt
+
+Derin öğrenme kavramını başlangıç seviyesindeki öğrencilere uygun şekilde açıkla. Yapay sinir ağlarının temel çalışma mantığını anlat. Makine öğrenmesi ile derin öğrenme arasındaki farkları örneklerle göster. Teknik terimleri sadeleştir ve konu sonunda 3 adet çoktan seçmeli soru hazırla. Soruların cevaplarını açıklamalarıyla birlikte ver.
+
+### ChatGPT Çıktısının Değerlendirilmesi
+
+- Derin öğrenmeyi sade bir dille açıklamıştır.
+- Yapay sinir ağlarının üç temel katmanını tanıtmıştır.
+- Makine öğrenmesi ve derin öğrenme arasındaki farkları açıklamıştır.
+- Günlük hayattan üç örnek vermiştir.
+- Üç test sorusu ve cevap anahtarı hazırlamıştır.
+
+### Google Gemini Çıktısının Değerlendirilmesi
+
+- Derin öğrenmeyi ayrıntılı şekilde açıklamıştır.
+- Girdi, gizli ve çıktı katmanlarını anlatmıştır.
+- Yapay sinir ağlarının ağırlıklarının nasıl güncellendiğini açıklamıştır.
+- Makine öğrenmesi ile derin öğrenmeyi karşılaştırmıştır.
+- Üç test sorusu ve ayrıntılı cevap açıklamaları hazırlamıştır.
+
+### Karşılaştırma
+
+ChatGPT daha sade ve başlangıç seviyesine uygun bir anlatım sunmuştur. Gemini ise teknik kavramları daha ayrıntılı açıklamış ve örneklerle desteklemiştir.
+
+### Doğruluk Kontrolü
+
+Temel bilgiler incelenmiş ve genel olarak doğru bulunmuştur. Ancak derin öğrenmenin her zaman çok büyük veri gerektirdiği söylenemez. Ayrıca makine öğrenmesinde özelliklerin otomatik öğrenilmesi de mümkündür.
+
+### Genel Sonuç
+
+Bu deneyde Gemini teknik açıklamalar bakımından daha kapsamlı sonuçlar üretmiştir. ChatGPT ise konunun temelini daha kolay anlaşılır biçimde aktarmıştır. Her iki araç da eğitim materyali hazırlamak için yararlı sonuçlar sağlamıştır.
