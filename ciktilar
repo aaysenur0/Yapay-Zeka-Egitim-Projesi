@@ -1,0 +1,116 @@
+# Yapay Zekâ ile Eğitim Materyali Hazırlama
+
+## Konu: Yapay Zekâ Nedir?
+
+### 1. Yapay Zekâ Tanımı
+
+Yapay zekâ (AI), bilgisayarların ve makinelerin insan zekâsına benzer şekilde öğrenme, problem çözme, karar verme ve tahmin yapma gibi görevleri yerine getirmesini sağlayan teknolojidir.
+
+### 2. Yapay Zekânın Kullanım Alanları
+
+- **Eğitim:** Kişiye özel öğrenme materyalleri ve soru hazırlama.
+- **Sağlık:** Hastalıkların teşhisinde karar destek sistemleri.
+- **Robotik:** Akıllı robotların geliştirilmesi.
+- **Ulaşım:** Sürücüsüz araç teknolojileri.
+- **Güvenlik:** Görüntü tanıma ve anomali tespiti.
+
+### 3. Yapay Zekânın Eğitimde Kullanılması
+
+Yapay zekâ eğitim alanında öğrencilerin öğrenme süreçlerini desteklemek amacıyla kullanılabilir.
+
+Örneğin:
+- Öğrencinin seviyesine uygun ders notları hazırlayabilir.
+- Çoktan seçmeli test soruları oluşturabilir.
+- Konuları örneklerle açıklayabilir.
+- Öğrenilen konuların tekrar edilmesini sağlayabilir.
+
+### 4. Yapay Zekânın Avantajları
+
+- Zamandan tasarruf sağlar.
+- Öğrenmeyi destekler.
+- Farklı öğrenme yöntemleri sunar.
+- Eğitim materyallerinin hazırlanmasını kolaylaştırır.
+
+### 5. Dikkat Edilmesi Gerekenler
+
+Yapay zekâ tarafından oluşturulan içerikler mutlaka kontrol edilmelidir. Yanlış veya eksik bilgiler içerebileceği unutulmamalıdır.
+
+## Sonuç
+
+Yapay zekâ, eğitim süreçlerini daha verimli ve erişilebilir hâle getirebilen önemli bir teknolojidir. Doğru kullanıldığında öğretmenlere ve öğrencilere önemli katkılar sağlayabilir.
+  # Yapay Zekâ Konusu Test Soruları
+
+**Soru 1:** Yapay zekâ nedir?
+
+A) Sadece hesaplama yapan makine  
+B) İnsan zekâsına benzer görevleri yerine getirebilen teknoloji  
+C) Bir bilgisayar donanımı  
+D) İnternet bağlantısı
+
+**Soru 2:** Aşağıdakilerden hangisi yapay zekânın kullanım alanlarından biridir?
+
+A) Sağlık  
+B) Eğitim  
+C) Robotik  
+D) Hepsi
+
+**Soru 3:** Yapay zekâ eğitim alanında nasıl kullanılabilir?
+
+A) Test soruları hazırlamak  
+B) Öğrenmeyi desteklemek  
+C) Ders materyali oluşturmak  
+D) Hepsi
+
+**Soru 4:** Yapay zekâ tarafından oluşturulan bilgiler için ne yapılmalıdır?
+
+A) Kontrol edilmeden kullanılmalıdır.  
+B) Her zaman doğru kabul edilmelidir.  
+C) Doğruluğu kontrol edilmelidir.  
+D) Hiç kullanılmamalıdır.
+
+**Soru 5:** Aşağıdakilerden hangisi yapay zekânın avantajıdır?
+
+A) Zamandan tasarruf sağlaması  
+B) Bilgiye erişimi zorlaştırması  
+C) Öğrenmeyi engellemesi  
+D) Verileri tamamen ortadan kaldırması
+
+## Cevap Anahtarı
+
+1. B
+2. D
+3. D
+4. C
+5. A
+
+## Değerlendirme
+
+- 5 doğru: Çok iyi!
+- 4 doğru: Başarılı!
+- 3 doğru: İyi, biraz daha tekrar yapabilirsin.
+- 2 doğru: Konuyu yeniden incele.
+- 0-1 doğru: Konuyu tekrar çalışman önerilir.
+  # Proje Çıktıları ve Açıklaması
+
+## Proje Adı
+Yapay Zekâ ile Eğitim Materyali ve Test Soruları Hazırlama
+
+## Projenin Amacı
+Bu projenin amacı, üretken yapay zekâ teknolojilerinden yararlanarak eğitim materyalleri ve ölçme-değerlendirme soruları hazırlamaktır.
+
+## Oluşturulan Ürünler
+
+1. Yapay zekâ konusunu açıklayan eğitim materyali.
+2. Konuya uygun 5 adet çoktan seçmeli test sorusu.
+3. Öğrencilerin cevaplarını değerlendirebilmeleri için cevap anahtarı.
+4. Öğrenme seviyesini ölçmeye yardımcı değerlendirme sistemi.
+
+## Kullanılan Teknoloji
+- Üretken yapay zekâ
+- ChatGPT
+- Markdown dosya formatı
+- GitHub
+
+## Sonuç
+Üretken yapay zekâ kullanılarak eğitim materyali ve test soruları oluşturulmuştur. Bu çalışma, yapay zekânın eğitim alanında nasıl kullanılabileceğini uygulamalı olarak göstermektedir.
+  
