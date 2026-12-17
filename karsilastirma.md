@@ -164,3 +164,40 @@ Elde edilen bilgiler genel olarak doğrudur. Ancak sağlık ve güvenlik gibi ö
 ### Genel Sonuç
 
 Bu deney sonucunda yapay zekânın birçok sektörde kullanıldığı görülmüştür. Sağladığı kolaylıkların yanında gizlilik, güvenilirlik ve yanlış sonuç üretme gibi sınırlılıkları da bulunmaktadır.
+---
+
+## 11. Beşinci Deney: Üretken Yapay Zekâ
+
+### Kullanılan Prompt
+
+Üretken yapay zekâ kavramını üniversite öğrencilerine başlangıç seviyesinde açıkla. Üretken yapay zekânın metin, görsel, ses ve kod üretme yeteneklerini ayrı ayrı örneklerle anlat. ChatGPT ve Google Gemini gibi araçların hangi amaçlarla kullanılabileceğini açıkla. Üretken yapay zekânın avantajlarını, risklerini ve sınırlılıklarını belirt. Konunun sonunda 5 adet çoktan seçmeli test sorusu hazırla ve cevap anahtarını ekle.
+
+### ChatGPT Çıktısının Değerlendirilmesi
+
+- Üretken yapay zekâyı sade bir şekilde açıklamıştır.
+- Metin, görsel, ses ve kod üretme yeteneklerini tanıtmıştır.
+- ChatGPT ve Gemini araçlarının kullanım amaçlarını açıklamıştır.
+- Avantajları ve sınırlılıkları belirtmiştir.
+- Beş test sorusu ve cevap anahtarı hazırlamıştır.
+
+### Google Gemini Çıktısının Değerlendirilmesi
+
+- Üretken yapay zekânın çalışma mantığını ayrıntılı açıklamıştır.
+- Metin, görsel, ses, video ve kod üretimini ele almıştır.
+- ChatGPT ve Gemini araçlarının kullanım alanlarını açıklamıştır.
+- Akademik dürüstlük, halüsinasyon, gizlilik ve önyargı konularına değinmiştir.
+- Beş test sorusu ve cevap anahtarı hazırlamıştır.
+
+### Karşılaştırma
+
+ChatGPT daha sade ve kısa bir anlatım sunarken Gemini daha ayrıntılı ve teknik bir açıklama hazırlamıştır.
+
+İki araç da üretken yapay zekânın avantajlarını ve risklerini açıklamıştır.
+
+### Doğruluk Kontrolü
+
+Temel bilgiler genel olarak doğrudur. Üretken yapay zekânın her zaman doğru veya özgün içerik üreteceği düşünülmemelidir. Bilgiler kontrol edilmeli ve kişisel verilerin korunmasına dikkat edilmelidir.
+
+### Genel Sonuç
+
+Bu deney sonucunda üretken yapay zekânın eğitim, araştırma, yazılım ve tasarım alanlarında kullanılabileceği görülmüştür. Ancak güvenilir sonuçlar elde etmek için kullanıcı kontrolü ve doğrulama önemlidir.
